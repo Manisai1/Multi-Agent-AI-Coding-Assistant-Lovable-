@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ColorfulTodo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app" role="main">
+        <!-- Header -->
+        <header role="banner" class="header">
+            <h1>ColorfulTodo</h1>
+            <label for="theme-select" class="visually-hidden">Select Theme</label>
+            <select id="theme-select" aria-label="Theme selector">
+                <!-- Options will be populated by JavaScript -->
+            </select>
+        </header>
+
+        <!-- Input area for new tasks -->
+        <section aria-labelledby="new-task-section" class="new-task-section">
+            <h2 id="new-task-section" class="visually-hidden">Add New Task</h2>
+            <input type="text" id="new-task-title" placeholder="New task title" aria-label="Task title" />
+            <textarea id="new-task-desc" placeholder="Optional description" aria-label="Task description"></textarea>
+            <button id="add-task-btn" type="button">Add</button>
+        </section>
+
+        <!-- Filter navigation -->
+        <nav id="filter-nav" aria-label="Task filter navigation" class="filter-nav">
+            <button data-filter="all" class="filter active" aria-pressed="true">All</button>
+            <button data-filter="active" class="filter" aria-pressed="false">Active</button>
+            <button data-filter="completed" class="filter" aria-pressed="false">Completed</button>
+        </nav>
+
+        <!-- Task list -->
+        <ul id="task-list" class="task-list" role="list" aria-live="polite"></ul>
+
+        <!-- Footer -->
+        <footer role="contentinfo" class="footer">
+            <p>© 2025 ColorfulTodo – Made with ❤️</p>
+        </footer>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
